@@ -1,0 +1,40 @@
+Function Main
+    Motor On
+    Speed 40
+    Power High
+    Call H
+    Call Five
+    Call Bo
+Fend
+
+Function H
+    Go Home
+    Go Out
+    Go H1 +Z(10)
+    Move H1
+    Move H2
+    Jump3 H2 +Z(10), H3 +Z(10), H3
+    Move H4
+    Jump3 H4 +Z(10), H5 +Z(10), H5
+    Move H6
+    Jump3 H6 +Z(10), Five1 +Z(10), Five1
+Fend
+
+Function Five
+    Move Five2
+    Move Five3
+    Arc Five4, Five CP
+    Arc Five, FiveT CP
+    Go Five1 +Z(10)
+Fend
+
+Function Bo
+    Go Box1 +Z(10)
+    Move Box1
+    Move Box2
+    Move Box3
+    Move Box4
+    Go Box4 +Z(10)
+    Go Out
+    Go Home
+Fend
